@@ -178,3 +178,5 @@ Zmiany: **19 nowych wpisów, 8 uzupełnionych starszych, razem 71.** Wersja **30
 25 listopada 2026, godz. 19:00 — ponownie sprawdzono TK-0002 (materiały ekspertów KPRP) i TK-0004 (oryginały poleceń dotyczących policji). Oba zgłoszenia pozostają otwarte. [Wynik przeglądu](przeglady.md#25-listopada-2026-wieczorem).
 
 26 listopada, 19:04. TK-0002 i TK-0004 oczekują na brakujące ekspertyzy i oryginały pism oraz polecenia dla Policji. Odwołanie od zakazu zgromadzenia nie uzupełnia tych dokumentów. [dziennik](przeglady.md#26-listopada-2026-wieczorem).
+
+28 listopada 19:02. TK-0004 nadal oczekuje. Rzecznik KSP potwierdził odpowiedź na odrębne pismo pełnomocnika z połowy listopada. Nadal brak oryginałów poleceń i pism do KGP. TK-0002 oczekuje m.in. na pełne ekspertyzy KPRP. [dziennik](przeglady.md#28-listopada-2026-wieczorem).
