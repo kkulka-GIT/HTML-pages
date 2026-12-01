@@ -184,3 +184,5 @@ Zmiany: **19 nowych wpisów, 8 uzupełnionych starszych, razem 71.** Wersja **30
 29 listopada, 19:04. TK-0002 i TK-0004 nadal oczekują na brakujące ekspertyzy KPRP oraz oryginały pism i poleceń Policji. Dzisiejsze stanowisko o dostępie do biura podawczego i ustalenia o zawiadomieniach KPRP dotyczą innych kwestii. [Dziennik](przeglady.md#29-listopada-2026-wieczorem).
 
 30 listopada, 19:00. TK-0002 i TK-0004 pozostają otwarte. Nadal brak pełnych ekspertyz oraz oryginałów poleceń Policji. Relacja prasowa o nocnej interwencji nie zawiera poszukiwanych poleceń. [Dziennik](przeglady.md#30-listopada-2026-wieczorem).
+
+1 grudnia, 18:57. TK-0002 i TK-0004 nadal oczekują. Nie odnaleziono brakujących pełnych ekspertyz ani oryginałów poleceń Policji. Odpowiedź rzeczniczki PG dotyczy czynności wobec urzędników KPRP. [Dziennik](przeglady.md#1-grudnia-2026-wieczorem).
