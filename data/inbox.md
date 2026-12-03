@@ -188,3 +188,5 @@ Zmiany: **19 nowych wpisów, 8 uzupełnionych starszych, razem 71.** Wersja **30
 1 grudnia, 18:57. TK-0002 i TK-0004 nadal oczekują. Nie odnaleziono brakujących pełnych ekspertyz ani oryginałów poleceń Policji. Odpowiedź rzeczniczki PG dotyczy czynności wobec urzędników KPRP. [Dziennik](przeglady.md#1-grudnia-2026-wieczorem).
 
 2 grudnia, 18:56. TK-0002 i TK-0004 nadal oczekują na brakujące pełne ekspertyzy KPRP oraz oryginalne pisma i polecenia dotyczące Policji. Notatka Biura RPO dotyczy prawa do zgromadzeń. [Dziennik](przeglady.md#2-grudnia-2026-wieczorem).
+
+3 grudnia, 19:00. TK-0002 i TK-0004 nadal oczekują na pełne ekspertyzy KPRP i oryginały pism i poleceń Policji. [Dziennik](przeglady.md#3-grudnia-2026-wieczorem).
