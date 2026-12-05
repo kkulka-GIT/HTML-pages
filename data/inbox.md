@@ -192,3 +192,5 @@ Zmiany: **19 nowych wpisów, 8 uzupełnionych starszych, razem 71.** Wersja **30
 3 grudnia, 19:00. TK-0002 i TK-0004 nadal oczekują na pełne ekspertyzy KPRP i oryginały pism i poleceń Policji. [Dziennik](przeglady.md#3-grudnia-2026-wieczorem).
 
 4 grudnia, 18:56. TK-0002 i TK-0004 nadal oczekują. Brak poszukiwanych pełnych ekspertyz KPRP i oryginalnych poleceń i pism Policji. [Dziennik](przeglady.md#4-grudnia-2026-wieczorem).
+
+5 grudnia, 19:00. TK-0002 i TK-0004 nadal oczekują na pełne ekspertyzy KPRP i oryginalne pisma i polecenia Policji. Podpisana uchwała o składach dotyczy odrębnej sprawy. [Dziennik](przeglady.md#5-grudnia-2026-wieczorem).
