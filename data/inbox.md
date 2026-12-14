@@ -210,3 +210,5 @@ Zmiany: **19 nowych wpisów, 8 uzupełnionych starszych, razem 71.** Wersja **30
 12 grudnia, 18:59. TK-0002 i TK-0004 nadal oczekują na pełne ekspertyzy KPRP i oryginalne dokumenty dotyczące poleceń Policji. [Wynik przeglądu](przeglady.md#12-grudnia-2026-wieczorem).
 
 13 grudnia, 18:57. TK-0002 i TK-0004 nadal oczekują na dokumenty źródłowe. [Wynik przeglądu](przeglady.md#13-grudnia-2026-wieczorem).
+
+14 grudnia, 18:59. TK-0002 nadal oczekuje na pełne ekspertyzy. Przy TK-0004 sprawdzono interpelację nr 20896 i prasowe omówienie odpowiedzi dotyczącej skali zabezpieczenia. Brak oryginałów poszukiwanych poleceń. [Dziennik](przeglady.md#14-grudnia-2026-wieczorem).
