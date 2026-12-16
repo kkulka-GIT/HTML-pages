@@ -840,3 +840,9 @@ Okno przeglądu od 14 grudnia 18:59 do 15 grudnia 18:55 czasu polskiego. Odczyt 
 Spójność. Podsumowanie, terminy, chronologię, opinie, dokumenty, opis sporu, metodologię, osobną historię i ostatni przegląd sprawdzono względem nowej zawartości. Dodano trzy wpisy pod datami zdarzeń i połączono je z wcześniejszymi materiałami. W chronologii 147 datowanych pozycji w kolejności malejącej, unikalne identyfikatory, odsyłacze wewnętrzne mają cele. Daty wpisów są źródłem kalendarza. Budowa i walidacja poprawne. Brak otwartych pozycji w ośmiopunktowym planie. Testu na Androidzie z TalkBackiem nie wykonywano.
 
 Sites potwierdził publikację **wersji 60** o 18:58:15, status succeeded, wdrożenie `appgdep_6b217fb130108191836454766cc10bd0`. Na [publicznej stronie](https://monitor-tk-2026.kkulka.chatgpt.site/) potwierdzono zgodność głównej zawartości HTML oraz 147 wpisów.
+
+## 16 grudnia 2026, 13:46 — pilotaż publicznego odsłuchu
+
+Na polecenie właściciela dodano odtwarzacz pod istniejącym kalendarzem i jedno nagranie: podsumowanie z 15 grudnia. To zapis stanu z chwili przeglądu, oznaczony jako wygenerowany przez AI. Porównano transkrypcję z wpisami. Chronologia nadal zawiera te same 147 wpisów; strony historii ani diagnostyki D1 nie zmieniano merytorycznie. Nie uruchomiono automatycznego importu nagrań.
+
+Sites potwierdził publikację **wersji 61** o 13:46:18 czasu polskiego. Commit źródeł: `b23941775da9ad0dc34d7c2635747a063be47dfe`; wdrożenie: `appgdep_6b228812f8888191a3d7d95893947c8d`. Bez logowania sprawdzono [kalendarz](https://monitor-tk-2026.kkulka.chatgpt.site/#kalendarz) oraz publiczne żądania pełnego pliku i zakresu audio (HTTP 206). W kolejnych zwykłych aktualizacjach zachowuj odtwarzacz i zatwierdzone audio, budując z aktualnej wersji źródeł Sites. Nie dodawaj kolejnych nagrań bez osobnego zakresu i kontroli treści.
