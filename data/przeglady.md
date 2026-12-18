@@ -885,3 +885,9 @@ Okno źródeł od 17 grudnia 19:01 do 18 grudnia 18:55 czasu polskiego. Odczytan
 Spójność. Podsumowanie, terminy, chronologię, indeks stanowisk, bibliotekę dokumentów, sekcję sporu i daty przeglądu porównano po aktualizacji. Nowe informacje mieszczą się w dotychczasowej metodologii i bieżącej chronologii. Osobna historia bez aktualizacji. Wszystkie osiem pozycji planu wykonano wcześniej. Chronologia ma 156 wpisów w kolejności malejącej, unikalne identyfikatory i działające cele odsyłaczy wewnętrznych. Odtwarzacz i dotychczasowe audio zachowano. Testu sprzętowego TalkBack nie przeprowadzono. Budowa i walidacja artefaktu poprawne.
 
 Sites potwierdził publikację **wersji 64** o 18:59:47 czasu polskiego, status succeeded, wdrożenie `appgdep_6b257487a64c819190101c132301b589`. Na [publicznej stronie](https://monitor-tk-2026.kkulka.chatgpt.site/) potwierdzono zgodność głównej zawartości HTML z przygotowaną wersją oraz 156 wpisów.
+
+## 18 grudnia 2026, 22:46 — dodanie nagrania z 16 grudnia
+
+Na polecenie właściciela dodano jedno zweryfikowane podsumowanie audio z 16 grudnia. Lokalną transkrypcję porównano z dwiema pozycjami dziennika z 16 grudnia i ich źródłami. Nagranie zachowuje przypisanie wypowiedzi Święczkowskiego i opinii Gilewicza; posiedzenie z 17 grudnia przedstawia jako zapowiedź według stanu na godzinę 19:02 w opisywanym dniu, a nie dzisiejszy status. Zachowano oznaczenie AI i stanu na czas przeglądu. Poza mapowaniem dnia do klipu i osadzeniem materiału nie zmieniono kalendarza, chronologii (156 pozycji) ani strony historii.
+
+Sites potwierdził publiczną **wersję 65**: wdrożenie `appgdep_6b25a9b976848191bed1c4cb103a9b9b`, źródła `dc41a4cc63eb6ab29b20fd0040db711ba55c7e51`. Na publicznym kalendarzu potwierdzono przypisanie obu nagrań, HTTP 206 dla obu dni i zgodność całego serwowanego nowego MP3 z plikiem wdrożenia. Nie uruchomiono automatycznego importu. Kolejne nagrania pozostają do weryfikacji.
