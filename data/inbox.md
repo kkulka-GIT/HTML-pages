@@ -222,3 +222,5 @@ Zmiany: **19 nowych wpisów, 8 uzupełnionych starszych, razem 71.** Wersja **30
 18 grudnia, 18:55. TK-0002 i TK-0004 nadal oczekują na pełne ekspertyzy KPRP i oryginalne polecenia dotyczące policji. [Wynik przeglądu](przeglady.md#18-grudnia-2026-wieczorem).
 
 19 grudnia, 19:02. TK-0002 i TK-0004 pozostają otwarte. Brak pełnych ekspertyz KPRP i oryginałów poleceń policji w sprawdzonych materiałach. [Wynik przeglądu](przeglady.md#19-grudnia-2026-wieczorem).
+
+20 grudnia, 18:56. TK-0002 i TK-0004 nadal oczekują na pełne ekspertyzy KPRP i oryginały poleceń policji. [Wynik przeglądu](przeglady.md#20-grudnia-2026-wieczorem).
