@@ -224,3 +224,5 @@ Zmiany: **19 nowych wpisów, 8 uzupełnionych starszych, razem 71.** Wersja **30
 19 grudnia, 19:02. TK-0002 i TK-0004 pozostają otwarte. Brak pełnych ekspertyz KPRP i oryginałów poleceń policji w sprawdzonych materiałach. [Wynik przeglądu](przeglady.md#19-grudnia-2026-wieczorem).
 
 20 grudnia, 18:56. TK-0002 i TK-0004 nadal oczekują na pełne ekspertyzy KPRP i oryginały poleceń policji. [Wynik przeglądu](przeglady.md#20-grudnia-2026-wieczorem).
+
+22 grudnia, 19:02. TK-0002 i TK-0004 pozostają otwarte. Odpowiedź MSWiA w sprawie mieszkań nie zawiera poszukiwanych poleceń dotyczących zabezpieczenia TK. Nie znaleziono pełnych ekspertyz KPRP. [Wynik przeglądu](przeglady.md#22-grudnia-2026-wieczorem).
