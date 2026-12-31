@@ -234,3 +234,5 @@ Zmiany: **19 nowych wpisów, 8 uzupełnionych starszych, razem 71.** Wersja **30
 27 grudnia, 18:56. TK-0002 i TK-0004 oczekują na pełne ekspertyzy KPRP i oryginały poleceń policji. [Wynik przeglądu](przeglady.md#27-grudnia-2026-wieczorem).
 
 28 grudnia, 18:55. TK-0002 i TK-0004 nadal oczekują na dokumenty. Odpowiedź rzeczniczki PG dotyczy wpływu zawiadomień KPRP po wizycie prezydenta. [Wynik przeglądu](przeglady.md#28-grudnia-2026-wieczorem).
+
+31 grudnia, 19:01. TK-0002 i TK-0004 nadal oczekują na dokumenty źródłowe. [Wynik przeglądu](przeglady.md#31-grudnia-2026-wieczorem).
