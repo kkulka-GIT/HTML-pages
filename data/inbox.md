@@ -236,3 +236,5 @@ Zmiany: **19 nowych wpisów, 8 uzupełnionych starszych, razem 71.** Wersja **30
 28 grudnia, 18:55. TK-0002 i TK-0004 nadal oczekują na dokumenty. Odpowiedź rzeczniczki PG dotyczy wpływu zawiadomień KPRP po wizycie prezydenta. [Wynik przeglądu](przeglady.md#28-grudnia-2026-wieczorem).
 
 31 grudnia, 19:01. TK-0002 i TK-0004 nadal oczekują na dokumenty źródłowe. [Wynik przeglądu](przeglady.md#31-grudnia-2026-wieczorem).
+
+1 stycznia 2027, 18:57. TK-0002 i TK-0004 nadal oczekują na pełne dokumenty. [Wynik przeglądu](przeglady.md#1-stycznia-2027-wieczorem).
